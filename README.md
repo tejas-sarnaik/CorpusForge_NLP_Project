@@ -169,6 +169,7 @@ Bug reports, feature requests, and suggestions are welcome. Please open an issue
 
 ## 📮 Contact
 
+
 Questions or issues? File an issue or contact [Tejas Sarnaik](mailto:tejassarnaik2120@gmail.com).
 
 ---
